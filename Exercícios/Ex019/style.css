@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(152, 245, 211);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: rgb(0, 96, 61);
+}
+
+#principal{
+    text-align: center;
+    background-color: rgb(255, 159, 194);
+}
+
+h2{
+    color: rgb(55, 136, 107)
+}
+
+.nivel1 {
+    color: rgb(0, 255, 0);
+}
+
+.nivel2 {
+    color: rgb(255, 255, 0);
+}
+
+.nivel3 {
+    color: rgb(255, 0, 0);
+}
