@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso de iframes</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        iframe{
+            width: 95vw;
+            height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Faça uma escolha</h1>
+    <h1 style="margin: auto;">Selecione uma das opções acima!</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, enim vitae. Iusto excepturi odio eveniet laborum veniam, ratione quo aut? Magni totam consequatur quos quidem deserunt quam a atque voluptatem! Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga omnis voluptatum, hic consequuntur enim reprehenderit impedit officia et illum, perferendis similique debitis sint deserunt nobis libero sed aliquam, accusamus inventore!</p>
+    <ul>
+        <li><a href="paginas-extras/pag001.html" target="frame">Primeira página</a></li>
+        <li><a href="paginas-extras/pag002.html" target="frame">Segunda página</a></li>
+        <li><a href="paginas-extras/pag003.html" target="frame">Terceira página</a></li>
+    </ul>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veritatis tempore, quibusdam vel nam, minus asperiores placeat impedit, praesentium enim vero voluptates voluptas quod. Atque quae porro doloremque explicabo, tempora itaque. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste ipsum reiciendis nam cum illo aliquam accusantium aperiam? Aut voluptas possimus, laudantium voluptatum eos quia culpa aperiam facere! Fugit, architecto ipsam?</p>
+    <iframe id="tela" name="frame" srcdoc="<h1 style='margin: auto;'>Selecione uma das opções acima!</h1>" frameborder="0">
+        <p>Infelizmente não funciona :/</p>
+    </iframe>
+</body>
+</html>
